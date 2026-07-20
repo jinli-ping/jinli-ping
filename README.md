@@ -7,7 +7,7 @@
 ### 👋 Hi, 我是 锦鲤-平 (jinli-ping)
 
 物流管理专业在读，关注 **AI 物流科技** 与 **企业风险管理**。
-在学 Python、Flask、数据分析，喜欢把课程理论做成能跑的工具。
+擅长用 AI 工具把想法变成能跑的产品——不写代码，但能把事情做出来。
 
 ---
 
@@ -19,9 +19,9 @@
 
 ---
 
-### 📊 技能
+### 🧰 工具箱
 
-`Python` `Flask` `Chart.js` `HTML/CSS` `Git` `Coze (扣子)` `WPS Office` `Excel`
+`Coze 扣子` `AI Agent 搭建` `Claude Code` `低代码开发` `WPS Office` `Excel` `Git`
 
 ---
 
