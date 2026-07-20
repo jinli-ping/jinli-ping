@@ -15,13 +15,14 @@
 
 | 项目 | 说明 | 链接 |
 |------|------|------|
+| **LogisticsOps** | 物流运营小助手 — 订单数据分析 · 库存安全预警 · 供应商评分管理 | [🔗 仓库](https://github.com/jinli-ping/LogisticsOps) · [🌐 在线体验](https://jinli-ping.github.io/LogisticsOps) |
 | **ALRSAT** | AI 物流科技企业风险自评工具 — 15 题量表 → 五维雷达图 → 三级管控建议 | [🔗 仓库](https://github.com/jinli-ping/ALRSAT) · [🌐 在线体验](https://jinli-ping.github.io/ALRSAT) |
 
 ---
 
 ### 📊 技能
 
-`Excel` `数据分析` `风险管理` `WPS Office` `Git`
+`Excel` `Python` `Flask` `Chart.js` `HTML/CSS` `数据分析` `风险管理` `Git`
 
 ---
 
